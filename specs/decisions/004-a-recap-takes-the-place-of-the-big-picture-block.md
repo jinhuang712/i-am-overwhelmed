@@ -12,9 +12,11 @@ When the big picture changed, a reply opened with a 📍 block: the goal, what w
 
 ## The choice
 
-Every reply after the first opens with `<recap>`: the current state of the work and what requires my attention. The line sets no length. On long work the recap takes a structured form, since the owner found one sentence too little there. The 📍 block, its section and its three emoji left the rule file.
+Every reply after the first opens with `<recap>`: progress against the goal and what requires my attention. The line sets no length. On long work the recap takes a structured form, since the owner found one sentence too little there. The 📍 block, its section and its three emoji left the rule file.
 
-The same day the recap took in four lines that looked back: "say what changed since the last reply", "say again what I need from an earlier reply", the background and the progress line.
+On 2026-12-03 the owner changed "the current state of the work" to "progress against the goal", so that the recap reviews the work against its goal.
+
+The same day as the choice, the recap took in four lines that looked back: "say what changed since the last reply", "say again what I need from an earlier reply", the background and the progress line.
 
 ---
 
@@ -31,4 +33,4 @@ The same day the recap took in four lines that looked back: "say what changed si
 
 ## Consequences
 
-No reply was run under the line. "Say what changed" had an eval behind it, and whether the recap carries it is not measured. The rubric still has a line that asks for the goal, what the user decided and what is open. The rule "Treat a matter as decided only after I have explicitly agreed to it" stays and moved under Replies.
+No reply was run under the line. "Say what changed" had an eval behind it, and whether the recap carries it is not measured. The rubric still has a line that asks for the goal, what the user decided and what is open. The rule on what is decided stays and moved under Replies. Since 2026-12-03 it reads "Call a matter decided only after I have explicitly agreed to it".

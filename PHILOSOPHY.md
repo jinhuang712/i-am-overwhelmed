@@ -141,7 +141,7 @@ the model prints a reply
 
 **A recap is attention, not a ledger.**
 
-Every reply after the first opens with a recap: the current state of the work and what requires my attention.
+Every reply after the first opens with a recap: progress against the goal and what requires my attention.
 
 ```
 a large piece of work               the main line, in every recap

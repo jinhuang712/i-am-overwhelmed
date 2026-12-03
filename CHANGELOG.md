@@ -8,8 +8,16 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+### Replies
+
+- Changed: the recap reports progress against the goal, in place of the current state of the work.
+- Changed: "call a matter decided only after I have explicitly agreed to it" rules what the reply says again. The rewording of 0.2.0 had made it "treat a matter as decided", which rules what the agent does.
+
+---
+
 ### README
 
+- Changed: "What you get" says that the recap gives progress against the goal.
 - Changed: "What you get" names what 0.2.0 adds: headings with an emoji, evidence in the reply and a recap.
 - Changed: the examples and the benchmark say that they come from earlier rules. The benchmark row on headings is gone, since the rules now ask for a heading on every part.
 

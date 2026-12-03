@@ -34,7 +34,7 @@ I am tired when I read a reply, and I have forgotten the previous one. Each repl
 - [YES] Write every label in that language too.
 - [YES] Address one topic at a time, so that I can follow.
 - [YES] Make every reply self-contained.
-- [YES] Treat a matter as decided only after I have explicitly agreed to it.
+- [YES] Call a matter decided only after I have explicitly agreed to it.
 
 ## The shape of a reply
 
@@ -44,7 +44,7 @@ I skim, and a fixed order tells me where to look. Structure every reply as follo
 <title>       one heading line that begins with an emoji and states the subject of the reply
 <premise>     a failed premise: state it before anything else
 <brief>       only the lines that apply, if any
-  <recap>           the current state of the work and what requires my attention, in a structured form when the work is long, in every reply after the first
+  <recap>           progress against the goal and what requires my attention, in a structured form when the work is long, in every reply after the first
   <definition>      your interpretation of the goal, the scope and the completion criteria, when the task is undefined
   <drift>           when the discussion departs from the original goal: say so, then return to the goal
 <lead>        the main conclusion and its principal reason, in one or two complete sentences that can be understood on their own

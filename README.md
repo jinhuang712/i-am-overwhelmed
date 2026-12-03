@@ -24,7 +24,7 @@ You are tired, you are doing three other things, and you skim. This plugin makes
 - **No late surprises**: the reply says now what it did not check and what risk is left.
 - **Easier to scan**: every part of a reply has a heading that begins with an emoji, a flow is drawn, and a long list gets a summary first.
 - **Evidence in the reply**: a claim comes with the excerpt or the output that supports it, so you can decide without opening a file.
-- **Attention on what matters**: every reply after the first opens with the state of the work and what requires your attention.
+- **Attention on what matters**: every reply after the first opens with progress against the goal and what requires your attention.
 - **Asks proactively**: Claude asks you more, to avoid the slop that comes from a guess.
 - **A cleaner context**: every reply Claude prints becomes context for the next turn, so structured replies may keep a long session on track.
 
