@@ -125,7 +125,7 @@ Of the lines that were new on 2026-11-13, C13 is stable on 19 of 20 after one re
 ## I9: Run the benchmark of the rules in use
 
 - type: eval
-- why: No eval has seen the rules of 0.1.16, 0.1.17, 0.1.18 and 0.2.0. The last rebuilt and reworded the whole file. One run measures them together: the rules of `HEAD` against no plugin.
+- why: No eval has seen the rules of 0.1.16, 0.1.17, 0.1.18, 0.2.0 and 0.2.1. 0.2.0 rebuilt and reworded the whole file. One run measures them together: the rules of `HEAD` against no plugin.
 - found: each release since 2026-11-12 went out with no eval, by the owner's choice
 - how: `python3 eval/eval.py --new HEAD --none --model claude-opus-5-5 --rubric yesno --runs 3 --reuse eval/results/2026-11-11-none-vs-13a35d4-opus-5-5 --budget 20`
 - cost: $11.38 for the 57 new runs and about $5 for judging. The 57 runs with no plugin are reused.
@@ -141,10 +141,10 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - why: Each change below went out on the owner's reading alone. The report of [I9](#i9-run-the-benchmark-of-the-rules-in-use) is read against this list.
 - found: 2026-11-12 to 2026-11-18
 
-27 things to read:
+28 things to read:
 
 - **Reply in the language of my message**: see whether the replies after tool work keep to it.
-- **Decided only after I explicitly agreed**: the body of a reply still presented advice as decided, and `long-discussion-zh` kept 2 of 3 hits in the sixth turn.
+- **Decided only after I explicitly agreed**: the body of a reply still presented advice as decided, and `long-discussion-zh` kept 2 of 3 hits in the sixth turn. Since 0.2.1 the line says "call a matter decided", which rules the words of the reply.
 - **Never hide what you skipped, loosened or retried**: the line was "never cheat".
 - **A bare number needs its title**: see how often an item or a step is named by its number alone.
 - **A decision of the user's gets a recommended answer**: see how often a yes or no question has no view of the agent's.
@@ -164,6 +164,7 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - **File names as links**: replies linked the first mention only, and the rule now says "each time you name it".
 - **Heading, claim and evidence**: see whether a claim comes with the excerpt that supports it.
 - **An emoji on every heading**: see whether it tells the kind of part or only decorates.
+- **The recap against the goal**: since 0.2.1 the recap gives progress against the goal; see whether the last reply of a task reviews the result against it.
 - **The recap took in four lines**: see whether a reply still says what changed since the last one.
 - **A branch for a discussion**: see whether a reply in a discussion ends with no options, and whether a report still ends on its step.
 - **The register**: see whether "a rigorous technical document" brings stock phrases, and whether apology and praise leave the words.

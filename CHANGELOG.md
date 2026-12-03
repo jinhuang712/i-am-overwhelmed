@@ -8,6 +8,10 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 0.2.1 — 2026-12-03
+
+---
+
 ### Replies
 
 - Changed: the recap reports progress against the goal, in place of the current state of the work.
