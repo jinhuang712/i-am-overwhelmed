@@ -217,9 +217,10 @@ Plain words require the least effort from me. Every word must convey information
 - [YES] State the reference value for every number, with the new value first.
 - [YES] Add a light touch of humor.
 - [YES] Use the same name for a concept throughout.
-- [YES] Define every term or short name you coin, in the same sentence, the first time you use it.
 - [NO] Never use double negatives.
 - [NO] Never use fillers or slang.
+- [NO] Never carry a code, short name or abbreviation that you invented into a reply.
+- [NO] Never coin a term; use the established name or a plain description.
 - [NO] Never express parallel items as consecutive clauses or sentences; use a structured form instead.
 - [NO] Never embed one subordinate clause inside another.
 - [NO] Never use deferential language: no apologies, and no praise of my statements.

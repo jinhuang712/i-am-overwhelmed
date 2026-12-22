@@ -141,7 +141,7 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - why: Each change below went out on the owner's reading alone. The report of [I9](#i9-run-the-benchmark-of-the-rules-in-use) is read against this list.
 - found: 2026-11-12 to 2026-11-18
 
-29 things to read:
+30 things to read:
 
 - **Reply in the language of my message**: see whether the replies after tool work keep to it.
 - **Decided only after I explicitly agreed**: the body of a reply still presented advice as decided, and `long-discussion-zh` kept 2 of 3 hits in the sixth turn. Since 0.2.1 the line says "call a matter decided", which rules the words of the reply.
@@ -171,6 +171,7 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - **Three samples of style**: see whether lists of similar items and parallel clauses fall.
 - **An unresolved problem**: see whether a reply names an error the agent met and left in place.
 - **Question tools against a skill**: see whether the agent asks in the message when a skill names a question tool.
+- **No invented codes or terms**: see whether a reply still names its own proposals by a letter in a later turn, and whether the project's own numbers still come with their titles.
 - **The whole file reworded**: see whether the rules that had an eval behind them still hold, such as the `diff` block and the ending of a reply.
 
 `<background>` needs a talk of several turns to show where it is due. The owner wants it for a complex matter or for a thing from many replies ago.
@@ -202,6 +203,7 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - why: The rule file was rebuilt on 2026-11-18, and the rubric judges the file as it was.
   - Two lines judge rules that left: one on what changed since the last reply and one on what the reader needs from an earlier reply.
   - The line on parallel clauses covers one sentence, and the rule now covers several.
+  - Two lines on coined terms, K7 and K8, ask whether the term is defined, and the rule bans the term since 2026-12-22.
   - No line judges the evidence under a claim, the emoji on a heading, a self-contained question, deferential language or a discussion.
   - Three lines take points for what the owner accepts: one for a reply longer than the question needs, one for more than one heading on a short answer, and one that read the label "claim" as a coined term with no definition.
   - Five more lines fired on the rebuilt rules alone in the comparison of 2026-11-18, and the owner counts none of the five hits as a fault: a simile, two names for one thing, a chain of causes in prose, a question after the next step and a first explanation with no other tested.

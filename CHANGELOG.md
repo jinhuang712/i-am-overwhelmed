@@ -11,6 +11,7 @@ The project uses [Semantic Versioning](https://semver.org/).
 ### Replies
 
 - Changed: the ban on built-in question tools holds even where a skill or another instruction asks for one.
+- Changed: a reply carries no code, short name or abbreviation that the agent invented, and no coined term. The rules used to allow one that was defined the first time it appeared.
 
 ---
 
