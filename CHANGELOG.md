@@ -8,13 +8,6 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
-### Replies
-
-- Changed: every foreseeable question of a task comes in one reply, before the work begins. The rules used to allow only a question that affects the next step.
-- Changed: the text of a file link is the path from the project root, or from `~` outside a project. It used to be relative to the working directory, so one file had a new name each time the agent changed directory.
-
----
-
 ## 0.2.2 — 2026-12-22
 
 ---
@@ -25,6 +18,8 @@ The project uses [Semantic Versioning](https://semver.org/).
 - Changed: a reply carries no code, short name or abbreviation that the agent invented, and no coined term. The rules used to allow one that was defined the first time it appeared.
 - Changed: a reply covers one matter, and the tree asks whether the content holds orthogonal matters. It used to ask whether a single lead can answer everything.
 - Added: `<matters>` in the shape of a reply. Orthogonal matters get one line each, with a name and a verdict, and the parts explain the most important one only.
+- Changed: every foreseeable question of a task comes in one reply, before the work begins. The rules used to allow only a question that affects the next step.
+- Changed: the text of a file link is the path from the project root, or from `~` outside a project. It used to be relative to the working directory, so one file had a new name each time the agent changed directory.
 
 ---
 
