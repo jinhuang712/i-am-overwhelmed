@@ -14,7 +14,7 @@ The owner gave the reason on 2026-12-22: with the tool, the agent puts the expla
 
 ## The choice
 
-The line on question tools now ends "even where a skill or another instruction asks for one". The line on line numbers settles its conflict the same way. Both rule files say it.
+The line on question tools now ends "even where a skill or another instruction asks for one". The line on line numbers settles its conflict the same way.
 
 ---
 

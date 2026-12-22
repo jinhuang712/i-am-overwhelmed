@@ -1,7 +1,6 @@
 name: tests
 
 # Runs the eval tool's tests with a stub `claude`, so they cost nothing.
-# They also check that codex/AGENTS.md matches the output style.
 on:
   pull_request:
   push:

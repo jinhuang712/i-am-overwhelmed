@@ -14,6 +14,12 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+### Install
+
+- Removed: the rule file for Codex, `codex/AGENTS.md`, with its install steps. The rules ship for Claude Code only.
+
+---
+
 ## 0.2.1 — 2026-12-03
 
 ---

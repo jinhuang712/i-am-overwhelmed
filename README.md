@@ -58,7 +58,7 @@ curl -fsSL https://raw.githubusercontent.com/jinhuang712/i-am-overwhelmed/master
 
 **Install with an agent**
 
-Paste this to Claude Code, Codex or another agent:
+Paste this to Claude Code:
 
 ```text
 Install i-am-overwhelmed by following https://raw.githubusercontent.com/jinhuang712/i-am-overwhelmed/master/INSTALL.md
@@ -81,7 +81,7 @@ Claude Code
 
 Its rules are about how Claude talks with you, and leave the engineering to Claude Code's own instructions. It is a set of instructions, so expect most replies to follow it, not all.
 
-That is one file per tool. For Claude Code it is [`plugin/output-styles/i-am-overwhelmed.md`](plugin/output-styles/i-am-overwhelmed.md), the plugin's output style, with `force-for-plugin` and `keep-coding-instructions`, so it stays after compaction and keeps Claude Code's own instructions. For Codex it is [`codex/AGENTS.md`](codex/AGENTS.md), the same rules without the Claude Code parts.
+That is one file: [`plugin/output-styles/i-am-overwhelmed.md`](plugin/output-styles/i-am-overwhelmed.md), the plugin's output style, with `force-for-plugin` and `keep-coding-instructions`, so it stays after compaction and keeps Claude Code's own instructions.
 
 Why the rules say what they say: [PHILOSOPHY.md](PHILOSOPHY.md). What every rule must meet: [DESIGNS.md](DESIGNS.md).
 
@@ -296,7 +296,7 @@ Edit the file, then:
 
 - [PROPOSAL.md](PROPOSAL.md): why the project exists and who it is for.
 - [PHILOSOPHY.md](PHILOSOPHY.md): the stances behind the rules.
-- [DESIGNS.md](DESIGNS.md): the 7 guidelines a rule must meet.
+- [DESIGNS.md](DESIGNS.md): the 6 guidelines a rule must meet.
 - [specs/decisions/](specs/decisions/): the choices in force, one file each.
 - [INSTALL.md](INSTALL.md): every way to install, update and remove it.
 - [CHANGELOG.md](CHANGELOG.md): what changed in each release.

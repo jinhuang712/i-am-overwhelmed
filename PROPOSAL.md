@@ -103,7 +103,7 @@ Whoever shares these traits gets the same replies. Whoever does not gets a file 
 
 ## Risks
 
-8 risks:
+7 risks:
 
 - **A rule is not followed**: an output style guarantees nothing, so each release is meant to run through the eval first.
 - **The judge favours the rule text**: the rubric is written from the rules, so we read line counts and quotes as well as totals.
@@ -111,5 +111,4 @@ Whoever shares these traits gets the same replies. Whoever does not gets a file 
 - **The file costs tokens on every request**: a new rule goes into a rule that exists whenever it can.
 - **Rules collide with other instructions**: the rules ask the agent to stop at a conflict and name it.
 - **The evidence is narrow**: 17 of 19 tasks are in Chinese and every run since 2026-11-10 is on Opus.
-- **The Codex rules never ran**: no eval has measured them.
 - **One reader judges**: the owner's own reading is the strongest signal we have, and it is one person's.

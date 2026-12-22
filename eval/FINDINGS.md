@@ -124,7 +124,7 @@ Every line says how strong its evidence is. "One case" means one reply or one ru
 
 ## What we do not know yet
 
-- Whether the rules do the same on Sonnet and on Codex. The evals from 2026-11-10 to 2026-11-12 ran on Opus, and the one of 2026-11-13 on Sonnet, with no arm on both.
+- Whether the rules do the same on Sonnet. The evals from 2026-11-10 to 2026-11-12 ran on Opus, and the one of 2026-11-13 on Sonnet, with no arm on both.
 - Whether the red flags that came with the tags come again. A second comparison with tags and without would say.
 - What the owner feels after some days of real use with the rules of 2026-11-10. No eval replaces that.
 - Whether the three trees in the rule file get in each other's way.

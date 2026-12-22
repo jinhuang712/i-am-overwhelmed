@@ -83,12 +83,11 @@ One cause is possible and not shown: the new lines of About Me, "Details overwhe
 - status: HALT
 - found: a talk on why style rules are not followed. The rule file has no Chinese character, and the owner reads replies in Chinese.
 - next: the owner said on 2026-11-18 that a Chinese edition is not needed for now
-- related: [7. One set of rules serves every agent](../DESIGNS.md#7-one-set-of-rules-serves-every-agent)
 
 3 facts bear on it:
 
 - **A forced style belongs to a plugin**: Claude Code's docs say `force-for-plugin` applies a style "whenever the plugin is enabled" and overrides the user's choice. They do not say what happens when one plugin forces two styles.
-- **Four files to keep in step**: Each edition has an output style and a file for Codex. A test compares the two English files today, and a translation cannot be compared line by line.
+- **Two files to keep in step**: Each edition is an output style, and a translation cannot be compared line by line.
 - **The evidence is on the English rules**: Every eval ran the English rules, and 17 of 19 tasks are in Chinese.
 
 ---
@@ -104,7 +103,7 @@ One cause is possible and not shown: the new lines of About Me, "Details overwhe
 
 3 things are open:
 
-- **A line that picks a tool**: "Never use built-in question tools" names tools. Its reason is in [014](../specs/decisions/014-questions-stay-in-the-message.md) since 2026-12-22. The file for Codex says the same as "ask in the message itself".
+- **A line that picks a tool**: "Never use built-in question tools" names tools. Its reason is in [014](../specs/decisions/014-questions-stay-in-the-message.md) since 2026-12-22.
 - **Lines worded as acts**: "Stop when instructions conflict" · "Question every premise that the work relies on" · "Never assume a fact that only I know" · "perform it, then report". All four were reworded with the whole file on 2026-11-18 and still name an act.
 - **A new line for About Me**: "I don't follow your work line by line" could be read as leave to act with fewer questions. It is not measured.
 
@@ -159,11 +158,11 @@ One cause is possible and not shown: the new lines of About Me, "Details overwhe
 
 ### [P1][DISCUSSION] What does the benchmark leave out?
 
-- description: 17 of 19 tasks are in Chinese, every run since 2026-11-10 is on Opus, and the Codex rules never ran. The owner asked to weigh this with the next benchmark.
+- description: 17 of 19 tasks are in Chinese, and every run since 2026-11-10 is on Opus. The owner asked to weigh this with the next benchmark.
 - created: 2026-11-12
 - status: OPEN
 - blocks: [I9: Run the benchmark of the rules in use](ISSUES.md#i9-run-the-benchmark-of-the-rules-in-use)
-- next: decide whether the run adds English tasks, Sonnet or Codex
+- next: decide whether the run adds English tasks or Sonnet
 
 ---
 

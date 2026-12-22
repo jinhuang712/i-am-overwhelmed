@@ -18,7 +18,7 @@ A list of tagged lines holds one family, and the sentence before it says which.
 | Rule | `[NEVER]` | forbidden |
 | Rule | `[BETTER]` | preferred, not required |
 
-The rule file is the product and has tags of its own: there `[YES]` means "do it" and `[NO]` means "never do it". The two rule files keep those tags. Every doc uses the 5 tags above.
+The rule file is the product and has tags of its own: there `[YES]` means "do it" and `[NO]` means "never do it". Every doc uses the 5 tags above.
 
 ---
 
@@ -28,7 +28,7 @@ The rule file is the product and has tags of its own: there `[YES]` means "do it
 
 1. [PROPOSAL.md](PROPOSAL.md) says why the project exists and who it is for.
 2. [PHILOSOPHY.md](PHILOSOPHY.md) holds the stances and their arguments.
-3. [DESIGNS.md](DESIGNS.md) holds the 7 guidelines a rule must meet.
+3. [DESIGNS.md](DESIGNS.md) holds the 6 guidelines a rule must meet.
 4. [The rule file](plugin/output-styles/i-am-overwhelmed.md) is the product and the contract with the reader.
 5. [plan/ROADMAP.md](plan/ROADMAP.md) says where the work stands.
 6. [plan/GOALS.md](plan/GOALS.md) holds the checks and their last results.
@@ -41,13 +41,12 @@ Before work on a rule or on the eval, read [eval/README.md](eval/README.md) and 
 
 ## Layout
 
-12 facts:
+11 facts:
 
 - The root holds the reasons and the contract: PROPOSAL · PHILOSOPHY · DESIGNS · README · INSTALL · CHANGELOG.
 - [`plan/`](plan/) holds GOALS · ROADMAP · ISSUES · TODO.
 - [`specs/decisions/`](specs/decisions/) holds one file per decision in force.
 - [`plugin/output-styles/i-am-overwhelmed.md`](plugin/output-styles/i-am-overwhelmed.md) is the rule file and the source of truth.
-- [`codex/AGENTS.md`](codex/AGENTS.md) is the rule file for Codex. It is a product file and not this file.
 - [`plugin/.claude-plugin/plugin.json`](plugin/.claude-plugin/plugin.json) holds the version.
 - [`plugin/evals/`](plugin/evals/) holds the cases of `claude plugin eval`.
 - [`install-claude.sh`](install-claude.sh) is the Claude Code installer.
@@ -56,9 +55,8 @@ Before work on a rule or on the eval, read [eval/README.md](eval/README.md) and 
 - `eval/flag-cases/` and `.local/` are private and git-ignored.
 - `CLAUDE.md` loads this file and holds nothing else.
 
-2 checks hold rules of their own, so no rule here repeats them:
+1 check holds a rule of its own, so no rule here repeats it:
 
-- A unit test fails when the two rule files differ in more than the frontmatter and the line on question tools.
 - CI runs the unit tests on every push, and the plugin load check when `plugin/` or `.claude-plugin/` changes.
 
 ---
@@ -161,7 +159,7 @@ Update only the docs an event affects.
 ```
 What just happened?
 ├── A rule was agreed
-│   ├── the rule file      both copies
+│   ├── the rule file      the line itself
 │   ├── CHANGELOG          under Unreleased
 │   └── GOALS              the effect it must have
 ├── Other work was agreed

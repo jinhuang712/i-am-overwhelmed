@@ -81,12 +81,11 @@ One benchmark runs the rules of `HEAD` against no plugin, and its report is read
 
 The next release ships rules that ran against the last release first.
 
-**Exit criteria** (3):
+**Exit criteria** (2):
 
 - **Objectives**
   - [O1: A release clears the bar](GOALS.md#o1-a-release-clears-the-bar)
 - **Constraints**
-  - [R1: The Codex rules match the output style](GOALS.md#r1-the-codex-rules-match-the-output-style)
   - [R2: The plugin loads in Claude Code](GOALS.md#r2-the-plugin-loads-in-claude-code)
 
 ---

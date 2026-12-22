@@ -1,6 +1,6 @@
 # Goals
 
-The eval tool in [`eval/`](../eval/README.md) checks most goals: it runs the same tasks under two sets of rules, blinds the replies and has model judges answer the lines of the rubric. A paid run needs a budget the owner names. The two constraints are checked by the unit tests and by CI on every push.
+The eval tool in [`eval/`](../eval/README.md) checks most goals: it runs the same tasks under two sets of rules, blinds the replies and has model judges answer the lines of the rubric. A paid run needs a budget the owner names. The constraint is checked by CI on every push.
 
 ---
 
@@ -19,7 +19,6 @@ Goals
 │   ├── 2,426 M4: Words of the rule file — what every request carries
 │   └── 92% M5: Stable answers of the rubric — how far a judge can be relied on
 └── Constraints
-    ├── ✅ R1: The Codex rules match the output style — two places may differ
     └── ✅ R2: The plugin loads in Claude Code — installed and enabled
 ```
 
@@ -187,22 +186,6 @@ M5 = answers that are the same in every round / answers
 ---
 
 ### Constraints
-
----
-
-#### R1: The Codex rules match the output style
-
-**Want**: The same replies for whoever shares the reader's traits, on any agent.
-
-**Checks**: [7. One set of rules serves every agent](../DESIGNS.md#7-one-set-of-rules-serves-every-agent)
-
-**Condition**: `codex/AGENTS.md` and the output style differ only in the frontmatter and in the line on question tools.
-
-**How**: A unit test in `eval/tests` compares the two files, and the `tests` workflow runs it on every push.
-
-**Status**: ✅ 2026-11-18
-
-The 60 unit tests passed on commit `f578233`.
 
 ---
 

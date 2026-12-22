@@ -2,7 +2,7 @@
 
 A user's message goes in and a reply comes out. Between them sits one file of rules, which the host adds to the agent's instructions on every request. The design is that file: who it is written for, how a rule in it is built, and what it leaves alone.
 
-i-am-overwhelmed is designed around 7 guidelines:
+i-am-overwhelmed is designed around 6 guidelines:
 
 1. **The plugin sets only the output style**: It adds no hooks, skills, tools or `CLAUDE.md`.
 2. **Every rule is one line with one tag**: A rule with a shape is a drawing under its own heading.
@@ -10,7 +10,6 @@ i-am-overwhelmed is designed around 7 guidelines:
 4. **The rule file follows its own rules**: It is easy to skim and speaks in the first person.
 5. **Every line pays for itself**: The file is sent with every request.
 6. **The rules are in our own words**: They name no genre and copy no standard.
-7. **One set of rules serves every agent**: A host gets a line of its own only where it needs one.
 
 ---
 
@@ -116,17 +115,3 @@ The cost is that a reader cannot look a rule up in a standard.
 - **Stance**: [Short means no empty words, not no grammar](PHILOSOPHY.md#what-carries-over-from-news-writing)
 - **Decisions**:
   - [013: The whole rule file is in a rigorous written register](specs/decisions/013-the-rule-file-is-in-a-rigorous-register.md)
-
----
-
-## 7. One set of rules serves every agent
-
-The rules are agent-neutral. The file for Codex differs from the output style in 2 places only: the frontmatter and the line on question tools.
-
-The cost is that a rule cannot lean on a feature that only one host has.
-
-**Ask**: Does this line hold for an agent other than Claude Code?
-
-- **Stance**: [The reader comes before any rule](PHILOSOPHY.md#who-are-the-rules-for)
-- **Decisions**:
-  - [014: Questions stay in the message, even where a skill asks for a question tool](specs/decisions/014-questions-stay-in-the-message.md)
