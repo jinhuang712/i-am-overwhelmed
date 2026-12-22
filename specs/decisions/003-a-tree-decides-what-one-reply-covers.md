@@ -14,6 +14,10 @@ Simple was the default and had a definition: "a few lines, no headings". To stay
 
 A tree decides what one reply covers: one lead and its parts, or the main thing and a list of what is left. Simple is a branch of that tree: a really simple thing gets a minimal reply. It has no length and no test of its own.
 
+On 2026-12-22 the owner changed the question that splits a reply. It was "Can a single lead answer everything?", and the agent could always write one lead that covered orthogonal matters: "delete three rules and change three" passed the test with six proposals in one reply. The tree now asks whether the content holds orthogonal matters, which are matters the reader can settle one without the other. The word is the owner's.
+
+The tree alone did not change the replies, so the template of a reply holds the rule too: `<matters>` gives each orthogonal matter one line, and `<part>` is for the most important matter only.
+
 ---
 
 ## Not chosen

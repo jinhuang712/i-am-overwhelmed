@@ -12,6 +12,8 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 - Changed: the ban on built-in question tools holds even where a skill or another instruction asks for one.
 - Changed: a reply carries no code, short name or abbreviation that the agent invented, and no coined term. The rules used to allow one that was defined the first time it appeared.
+- Changed: a reply covers one matter, and the tree asks whether the content holds orthogonal matters. It used to ask whether a single lead can answer everything.
+- Added: `<matters>` in the shape of a reply. Orthogonal matters get one line each, with a name and a verdict, and the parts explain the most important one only.
 
 ---
 
