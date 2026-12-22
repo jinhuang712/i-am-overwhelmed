@@ -8,6 +8,12 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+### Replies
+
+- Changed: every foreseeable question of a task comes in one reply, before the work begins. The rules used to allow only a question that affects the next step.
+
+---
+
 ## 0.2.2 — 2026-12-22
 
 ---

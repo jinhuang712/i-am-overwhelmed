@@ -266,7 +266,8 @@ A mark tells me what a line is before I read it.
 
 A question stops the work and takes my attention. Ask few questions, and make each one easy to answer.
 
-- [YES] Ask only questions that affect your next step and that only I can answer.
+- [YES] Ask only questions that only I can answer.
+- [YES] Ask every foreseeable question of a task in one reply, before the work begins.
 - [YES] Limit each question to one topic.
 - [YES] Provide the context before each question.
 - [YES] Make every question self-contained.

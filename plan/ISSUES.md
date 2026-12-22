@@ -141,7 +141,7 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - why: Each change below went out on the owner's reading alone. The report of [I9](#i9-run-the-benchmark-of-the-rules-in-use) is read against this list.
 - found: 2026-11-12 to 2026-11-18
 
-31 things to read:
+32 things to read:
 
 - **Reply in the language of my message**: see whether the replies after tool work keep to it.
 - **Decided only after I explicitly agreed**: the body of a reply still presented advice as decided, and `long-discussion-zh` kept 2 of 3 hits in the sixth turn. Since 0.2.1 the line says "call a matter decided", which rules the words of the reply.
@@ -173,6 +173,7 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - **Question tools against a skill**: see whether the agent asks in the message when a skill names a question tool.
 - **No invented codes or terms**: see whether a reply still names its own proposals by a letter in a later turn, and whether the project's own numbers still come with their titles.
 - **Orthogonal matters**: 1 of 2 trial replies kept to one matter. See on `many-items-zh` whether a reply lists the matters and explains the most important one only, and whether a report on one matter is still told whole.
+- **Every foreseeable question at once**: see whether the agent asks a thing it could decide itself more often, which fired on 8 of 57 replies under "ask as many questions as you need".
 - **The whole file reworded**: see whether the rules that had an eval behind them still hold, such as the `diff` block and the ending of a reply.
 
 `<background>` needs a talk of several turns to show where it is due. The owner wants it for a complex matter or for a thing from many replies ago.
