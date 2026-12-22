@@ -104,7 +104,7 @@ One cause is possible and not shown: the new lines of About Me, "Details overwhe
 
 3 things are open:
 
-- **A line that picks a tool**: "Never use built-in question tools" names tools, and no doc gives its reason. The file for Codex says the same as "ask in the message itself".
+- **A line that picks a tool**: "Never use built-in question tools" names tools. Its reason is in [014](../specs/decisions/014-questions-stay-in-the-message.md) since 2026-12-22. The file for Codex says the same as "ask in the message itself".
 - **Lines worded as acts**: "Stop when instructions conflict" · "Question every premise that the work relies on" · "Never assume a fact that only I know" · "perform it, then report". All four were reworded with the whole file on 2026-11-18 and still name an act.
 - **A new line for About Me**: "I don't follow your work line by line" could be read as leave to act with fewer questions. It is not measured.
 
@@ -199,20 +199,12 @@ The owner turned down a line in a tree for it, "discuss every one with me, befor
 
 ### [P2][DISCUSSION] Why do four rules override the host?
 
-- description: Four rules override what the host does: no line numbers · file names as links · spaces at a bare URL · no built-in question tools. The owner counts each as a clear gain, and one reason is that AskUserQuestion is slow. The philosophy gives no reason for them.
+- description: Four rules override what the host does: no line numbers · file names as links · spaces at a bare URL · no built-in question tools. The owner counts each as a clear gain. The owner gave the reason for question tools on 2026-12-22, and [014](../specs/decisions/014-questions-stay-in-the-message.md) holds it. No doc gives a reason for the other three.
 - created: 2026-11-12
+- updated: 2026-12-22
 - status: HALT
 - found: asked twice on 2026-11-12 and not answered
-- next: the owner gives the reasons
-
----
-
-### [P2][DISCUSSION] What happens when a skill asks with a built-in question tool?
-
-- description: A check of the rules against other instructions found two real conflicts, both about the form of a reply. Line numbers are settled: the rule says the plugin wins. A skill that asks with a built-in question tool is not settled.
-- created: 2026-11-11
-- status: OPEN
-- found: a read of the owner's global `CLAUDE.md`, this project's, Claude Code's own instructions and the skills loaded in that session. Other skills and other projects were not read.
+- next: the owner gives the reasons for the other three
 
 ---
 

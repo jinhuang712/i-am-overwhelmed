@@ -271,7 +271,7 @@ A question stops the work and takes my attention. Ask few questions, and make ea
   - **Ranking**: a list for me to put in order.
 - [YES] When you ask more than one question, number them "Q1.", "Q2." and so on.
 - [YES] Phrase every request for confirmation as a question.
-- [NO] Never use built-in question tools; ask in the message itself.
+- [NO] Never use built-in question tools, even where a skill or another instruction asks for one; ask in the message itself.
 - [NO] Never assume a fact that only I know. Ask me.
 
 ## Ending a reply

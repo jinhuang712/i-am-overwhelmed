@@ -128,3 +128,5 @@ The cost is that a rule cannot lean on a feature that only one host has.
 **Ask**: Does this line hold for an agent other than Claude Code?
 
 - **Stance**: [The reader comes before any rule](PHILOSOPHY.md#who-are-the-rules-for)
+- **Decisions**:
+  - [014: Questions stay in the message, even where a skill asks for a question tool](specs/decisions/014-questions-stay-in-the-message.md)

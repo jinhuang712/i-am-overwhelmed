@@ -8,6 +8,12 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+### Replies
+
+- Changed: the ban on built-in question tools holds even where a skill or another instruction asks for one.
+
+---
+
 ## 0.2.1 — 2026-12-03
 
 ---
