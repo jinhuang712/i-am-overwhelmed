@@ -159,7 +159,7 @@ task limits: $27.75 for the runs + $5.10 for judging = $32.85 at most
 | [`FINDINGS.md`](FINDINGS.md) | What the evals taught us |
 | [`results/`](results/) | One folder per eval: report, ledger, scores, mappings. `raw/` is git-ignored |
 | [`fixtures/`](fixtures/) | `many-bugs/`, `free-text-due/`, and their answer keys, kept outside them |
-| [`tests/`](tests/) | Tests with a stub `claude`, so they cost nothing: `python3 -m unittest discover eval/tests` |
+| [`tests/`](tests/) | Tests with a stub `claude`, so they cost nothing: `python3 eval/tests/parallel.py` runs them on all CPU cores, and `python3 -m unittest discover eval/tests` runs them one by one |
 
 Every run has `CLAUDE.md` files, user settings and hooks off, and the installed plugin disabled, so the only difference between arms is the plugin directory. The judges start the same way. Agent tasks run in auto mode, so the permission classifier reviews their calls.
 

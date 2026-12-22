@@ -20,6 +20,12 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+### CI
+
+- Changed: the `tests` workflow runs the same tests on all CPU cores, through `eval/tests/parallel.py`.
+
+---
+
 ## 0.2.1 — 2026-12-03
 
 ---

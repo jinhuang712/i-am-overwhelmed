@@ -194,7 +194,7 @@ On the eval:
 - [MUST] run `python3 eval/eval.py --old <ref> --dry-run` before a real run.
 - [MUST] run `python3 eval/eval.py --smoke` before a full run, under a small approved budget.
 - [MUST] start a model that has no cost history with a small smoke run.
-- [MUST] run `python3 -m unittest discover eval/tests` after changing the eval, which costs nothing.
+- [MUST] run `python3 eval/tests/parallel.py` after changing the eval, which costs nothing.
 - [MUST] judge with the yes or no rubric, since the scale in `eval/rubric.md` is frozen.
 - [MUST] write a rubric line as the rubric's own part "How to write a line" says.
 - [MUST] read the lines of a deck before you add one to it, since a line that says what another says counts a fault twice.
