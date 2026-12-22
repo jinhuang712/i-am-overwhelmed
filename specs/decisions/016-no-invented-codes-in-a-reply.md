@@ -1,4 +1,4 @@
-# 015. A reply carries no code or term that the agent invented
+# 016. A reply carries no code or term that the agent invented
 
 Decided: 2026-12-22
 

@@ -1,6 +1,6 @@
 # Roadmap
 
-**Current checkpoint**: [CP1: The rubric can be relied on](#cp1-the-rubric-can-be-relied-on). 0.2.1 is released since 2026-12-03. It reworded the recap and the line on what is decided, on the rule file that 0.2.0 rebuilt on 2026-11-18. No eval has seen the rules of the last five releases. The full benchmark and the work on the rubric wait until the owner has budget for them.
+**Current checkpoint**: [CP1: The rubric can be relied on](#cp1-the-rubric-can-be-relied-on). 0.2.2 is released since 2026-12-22. A reply now explains one matter, lists the orthogonal ones and carries no code that the agent invented, on the rule file that 0.2.0 rebuilt on 2026-11-18. No eval has seen the rules of the last six releases. The full benchmark and the work on the rubric wait until the owner has budget for them.
 
 The order was agreed on 2026-11-11: first make the rubric something we can rely on, then go back to the rules.
 

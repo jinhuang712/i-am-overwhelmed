@@ -115,4 +115,4 @@ The cost is that a reader cannot look a rule up in a standard.
 - **Stance**: [Short means no empty words, not no grammar](PHILOSOPHY.md#what-carries-over-from-news-writing)
 - **Decisions**:
   - [013: The whole rule file is in a rigorous written register](specs/decisions/013-the-rule-file-is-in-a-rigorous-register.md)
-  - [015: A reply carries no code or term that the agent invented](specs/decisions/015-no-invented-codes-in-a-reply.md)
+  - [016: A reply carries no code or term that the agent invented](specs/decisions/016-no-invented-codes-in-a-reply.md)
