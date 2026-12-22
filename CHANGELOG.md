@@ -11,6 +11,7 @@ The project uses [Semantic Versioning](https://semver.org/).
 ### Replies
 
 - Changed: every foreseeable question of a task comes in one reply, before the work begins. The rules used to allow only a question that affects the next step.
+- Changed: the text of a file link is the path from the project root, or from `~` outside a project. It used to be relative to the working directory, so one file had a new name each time the agent changed directory.
 
 ---
 

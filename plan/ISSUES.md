@@ -161,7 +161,7 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - **Headings on every reply and part**: read C13 and T22.
 - **The recap**: watch for a ledger of what was done, for a recap on a quick question and for a recap that says what `<background>` says.
 - **Three or more things in one sentence**: 14 of 20 replies did it with and without the plugin, and the owner holds the rule's wording to be right.
-- **File names as links**: replies linked the first mention only, and the rule now says "each time you name it".
+- **File names as links**: replies linked the first mention only, and the rule now says "each time you name it". Since 2026-12-22 the link text starts at the project root; see whether one file keeps one name.
 - **Heading, claim and evidence**: see whether a claim comes with the excerpt that supports it.
 - **An emoji on every heading**: see whether it tells the kind of part or only decorates.
 - **The recap against the goal**: since 0.2.1 the recap gives progress against the goal; see whether the last reply of a task reviews the result against it.

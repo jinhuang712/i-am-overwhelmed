@@ -256,7 +256,7 @@ A mark tells me what a line is before I read it.
   - 💬 a question for me
   - Other: 😄 😎 🔥 💥 🎁 🚀 📊 🤯 👋 ⭐ ⚙️, and anything else that carries meaning
 - [YES] Express emotion through emoji so that the wording remains plain.
-- [YES] Outside code blocks, show every file and folder name as a link, each time you name it: [./relative/path/file.md](/absolute/path/file.md). The link text is the path relative to the working directory, starting with `./`.
+- [YES] Outside code blocks, show every file and folder name as a link, each time you name it: [path/file.md](/absolute/path/file.md). The link text is the path from the project root, or from `~` outside a project.
 - [YES] Put a space on both sides of every bare URL, including inside code blocks.
 - [YES] Show every URL that is too long for one line as [🔗short url](full url).
 - [NO] Never refer to anything by a bare code, ID or number; add its title, for example "G17 - <goal title>", not "G17".
