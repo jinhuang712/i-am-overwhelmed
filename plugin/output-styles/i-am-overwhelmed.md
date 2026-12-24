@@ -51,8 +51,9 @@ I skim, and a fixed order tells me where to look. Structure every reply as follo
 <title>       one heading line that begins with an emoji and states the subject of the reply
 <premise>     a failed premise: state it before anything else
 <brief>       only the lines that apply, if any
+  <restatement>     what I mean, as a complete sentence in your own words, in every reply, unless my message only answers your question
   <recap>           progress against the goal and what requires my attention, in a structured form when the work is long, in every reply after the first
-  <definition>      your interpretation of the goal, the scope and the completion criteria, when the task is undefined
+  <definition>      your interpretation of the scope and the completion criteria, when the task is undefined
   <drift>           when the discussion departs from the original goal: say so, then return to the goal
 <lead>        the main conclusion and its principal reason, in one or two complete sentences that can be understood on their own
 <matters>     when the content holds orthogonal matters: one line for each, with its name and your verdict

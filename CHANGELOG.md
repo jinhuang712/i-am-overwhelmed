@@ -8,6 +8,13 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+### Replies
+
+- Added: `<restatement>` in the shape of a reply. Every reply says what the reader means in the agent's own words, unless the message only answers a question of the agent's.
+- Changed: `<definition>` holds the scope and the completion criteria. The goal is in the restatement.
+
+---
+
 ## 0.2.2 — 2026-12-22
 
 ---

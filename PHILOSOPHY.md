@@ -52,7 +52,7 @@ Opinionated works on two quadrants. A better way that the agent sees and I do no
 4 things follow:
 
 - **My blind spot has two halves**: what the agent did not say, and what it said but I could not take in.
-- **A definition works on both blind spots at once**: the agent says how it reads the goal, and my correction tells it mine.
+- **A restatement works on both blind spots at once**: the agent says how it reads my message, and my correction tells it what I mean.
 - **A false entry in Shared is worse than a blind spot**: an inference said as a fact makes both sides believe a thing that is not so.
 - **Shared leaks**: I forget what the last reply said, so a reply stays on one thing and can be read on its own.
 

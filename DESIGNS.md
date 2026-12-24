@@ -76,6 +76,7 @@ The cost is that a condition about the state of the talk, such as "we drift from
   - [008: Every part of a reply is built as a heading, a claim and its evidence](specs/decisions/008-every-part-is-a-heading-a-claim-and-its-evidence.md)
   - [009: A discussion has its own branch in two trees](specs/decisions/009-a-talk-has-its-own-branch.md)
   - [017: The questions of a task come in one reply, before the work begins](specs/decisions/017-questions-come-before-the-work.md)
+  - [018: Every reply restates what the reader means](specs/decisions/018-every-reply-restates-what-the-reader-means.md)
 
 ---
 

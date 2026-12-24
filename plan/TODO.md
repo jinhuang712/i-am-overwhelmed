@@ -21,7 +21,7 @@
   - No goal measures the reader: what they understood, how fast they decided or what they kept.
   - The owner asked for wants in precise written terms and not in a spoken register.
 
-The owner turned down 6 candidates, so they are raised again only with a new fact: the decision stays with me · the agent shows it understood me · say a thing once · pick up after a break · readable on a phone · a claim that is cheap to check. Later that day the owner asked for evidence inside the reply, in the owner's own words, and it became two rules on evidence.
+The owner turned down 6 candidates, so they are raised again only with a new fact: the decision stays with me · the agent shows it understood me · say a thing once · pick up after a break · readable on a phone · a claim that is cheap to check. Later that day the owner asked for evidence inside the reply, in the owner's own words, and it became two rules on evidence. On 2026-12-24 the owner asked for "the agent shows it understood me" as a rule for the reply, and [018](../specs/decisions/018-every-reply-restates-what-the-reader-means.md) holds it. It adds no want.
 
 The owner did not answer on 6 more: understand and not only finish reading · remember the conclusion later · see what I had not thought of · have a vague thought made clear · no unfinished thing held in mind · speak loosely and be understood.
 
