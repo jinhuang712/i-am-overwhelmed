@@ -8,6 +8,10 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 0.2.3 — 2026-12-24
+
+---
+
 ### Replies
 
 - Added: `<restatement>` in the shape of a reply. Every reply says what the reader means in the agent's own words, unless the message only answers a question of the agent's.
