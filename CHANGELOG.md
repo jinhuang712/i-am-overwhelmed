@@ -11,6 +11,7 @@ The project uses [Semantic Versioning](https://semver.org/).
 ### Replies
 
 - Changed: `<restatement>` also holds the context that the reply depends on, and the agent chooses its form and position. It used to be one complete sentence before the lead.
+- Changed: the agent also chooses the form and position of `<recap>`. The rules used to ask for a structured form when the work is long, before the lead.
 
 ---
 

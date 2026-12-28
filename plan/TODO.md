@@ -73,12 +73,11 @@ One cause is possible and not shown: the new lines of About Me, "Details overwhe
 - created: 2026-12-28
 - status: OPEN
 - found: the owner's local sessions, about 70 of Astra's replies read by the agent
-- next: the owner takes or turns down each of the three matters below, one at a time
-- related: the owner settled two matters the same day. [018](../specs/decisions/018-every-reply-restates-what-the-reader-means.md) holds the restatement, and [005](../specs/decisions/005-every-reply-and-every-part-has-a-heading.md) holds the headings on a short reply.
+- next: the owner takes or turns down each of the two matters below
+- related: the owner settled three matters the same day. [018](../specs/decisions/018-every-reply-restates-what-the-reader-means.md) holds the restatement, and [005](../specs/decisions/005-every-reply-and-every-part-has-a-heading.md) holds the headings on a short reply. [004](../specs/decisions/004-a-recap-takes-the-place-of-the-big-picture-block.md) holds the recap: Astra gives its answer at a median of 0 characters into the reply, against 56 under 0.2.3, and the owner left the form and position to the agent.
 
-3 matters are open:
+2 matters are open:
 
-- **The recap before the answer**: Astra gives its answer first, at a median of 0 characters into the reply, against 56 under the rules. The recap still comes before the lead.
 - **The end of a reply**: Astra says what is not done or not verified near the end of 45% of its replies, against 25%, and ends 3% on a question, against 38%. It also asks through a question tool in 12% of its turns.
 - **Semicolons and contrasts**: Astra's system prompt bans semicolons and contrasts with a way the user did not raise. Semicolons stand in 1% of its replies, against 34%.
 

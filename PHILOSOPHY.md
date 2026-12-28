@@ -141,7 +141,7 @@ the model prints a reply
 
 **A recap is attention, not a ledger.**
 
-Every reply after the first opens with a recap: progress against the goal and what requires my attention.
+Every reply after the first holds a recap: progress against the goal and what requires my attention. The model decides what form it takes and where it stands.
 
 ```
 a large piece of work               the main line, in every recap
@@ -152,7 +152,7 @@ a large piece of work               the main line, in every recap
 
 6 things hold:
 
-- **A recap grows with the work**: one sentence is too little on a long task, so the recap takes a structured form then.
+- **A recap grows with the work**: one sentence is too little on a long task, and the model judges how much the recap needs.
 - **A ledger grows, and attention moves**: a list of the goal with what was decided and what is open grows with the talk, and much of it is not what I am on.
 - **The books belong in a file**: what is decided and what is open is already in the context, and a file keeps it better than a reply does.
 - **Writing that file is how the agent works**: the rules leave it alone.

@@ -16,16 +16,19 @@ Every reply after the first opens with `<recap>`: progress against the goal and 
 
 On 2026-12-03 the owner changed "the current state of the work" to "progress against the goal", so that the recap reviews the work against its goal.
 
+On 2026-12-28 the owner left the form and the position of the recap to the agent, as with the restatement in [018](018-every-reply-restates-what-the-reader-means.md). The words "in a structured form when the work is long" left the line. The recap is still due in every reply after the first.
+
 The same day as the choice, the recap took in four lines that looked back: "say what changed since the last reply", "say again what I need from an earlier reply", the background and the progress line.
 
 ---
 
 ## Not chosen
 
-4 other ways:
+5 other ways:
 
 - **Keep the 📍 block**: it is a ledger, and the books belong in a file.
 - **A cap of three lines**: the owner asked for no length, since the model is able to judge it.
+- **A fixed place after the lead**: the agent's pick on 2026-12-28, so that the answer comes first and the reader knows where to look. The owner holds that the rules do not teach the model how to do it.
 - **A list of what the recap holds**: each named thing invites a line that fills it.
 - **A condition the model judges, such as "when the big picture changes"**: on Sonnet the block was missing in 10 of 10 replies of one task.
 
