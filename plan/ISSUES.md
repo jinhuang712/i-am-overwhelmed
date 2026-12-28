@@ -159,7 +159,7 @@ The run goes on the owner's second Claude Code profile. It must include `vague-z
 - **`<background>`**: see whether it restates the question or is said when there is nothing to say.
 - **No length**: read the lines of `chat-en` and `chat-zh`, and the three lines that watch for a reply cut too short.
 - **Headings on every reply and part**: read C13 and T22.
-- **The restatement**: see whether it states the intent or repeats the message, whether every reply opens with the same phrase, and whether it stays out when the message only answers a question.
+- **The restatement**: see whether it states the intent or repeats the message, whether every reply opens with the same phrase, and whether it stays out when the message only answers a question. Since 2026-12-28 the agent chooses its form and position; see whether the form varies with the reply, and whether the context is still there when the restatement is part of the lead.
 - **The recap**: watch for a ledger of what was done, for a recap on a quick question and for a recap that says what `<background>` says.
 - **Three or more things in one sentence**: 14 of 20 replies did it with and without the plugin, and the owner holds the rule's wording to be right.
 - **File names as links**: replies linked the first mention only, and the rule now says "each time you name it". Since 2026-12-22 the link text starts at the project root; see whether one file keeps one name.

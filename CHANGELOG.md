@@ -8,6 +8,12 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+### Replies
+
+- Changed: `<restatement>` also holds the context that the reply depends on, and the agent chooses its form and position. It used to be one complete sentence before the lead.
+
+---
+
 ## 0.2.3 — 2026-12-24
 
 ---
