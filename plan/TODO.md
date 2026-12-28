@@ -67,6 +67,25 @@ One cause is possible and not shown: the new lines of About Me, "Details overwhe
 
 ---
 
+### [P1][DISCUSSION] Which ways of GPT 6.3 Astra do the rules take?
+
+- description: The owner asked on 2026-12-28 how the rules can bring a reply closer to Astra's. The agent compared 399 of its final replies from 16 sessions with 154 of Claude's under 0.2.3 from 11 sessions. The tasks differ between the two sides, and a script did the counts.
+- created: 2026-12-28
+- status: OPEN
+- found: the owner's local sessions, about 70 of Astra's replies read by the agent
+- next: the owner takes or turns down each of the three matters below, one at a time
+- related: the owner settled two matters the same day. [018](../specs/decisions/018-every-reply-restates-what-the-reader-means.md) holds the restatement, and [005](../specs/decisions/005-every-reply-and-every-part-has-a-heading.md) holds the headings on a short reply.
+
+3 matters are open:
+
+- **The recap before the answer**: Astra gives its answer first, at a median of 0 characters into the reply, against 56 under the rules. The recap still comes before the lead.
+- **The end of a reply**: Astra says what is not done or not verified near the end of 45% of its replies, against 25%, and ends 3% on a question, against 38%. It also asks through a question tool in 12% of its turns.
+- **Semicolons and contrasts**: Astra's system prompt bans semicolons and contrasts with a way the user did not raise. Semicolons stand in 1% of its replies, against 34%.
+
+The agent advises against one of its ways: it often says that all checks passed and shows no excerpt.
+
+---
+
 ### [P2][IDEA] Free counts for style
 
 - description: A script can count three faults of style in the replies of a run: a sentence with a row of three or more like things, a sentence over 40 characters and a sentence with three or more marks inside. In the agent's replies of 2026-11-18 they stood at 4% of 650 sentences, 29% of 596 and 21% of 596. A count finds a fault and binds nothing.
